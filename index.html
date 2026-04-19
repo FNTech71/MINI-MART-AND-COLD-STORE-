@@ -342,15 +342,19 @@ input:focus,select:focus{border-color:var(--g600)}
 // How to get it: console.firebase.google.com
 //   → Your project → Project Settings → Your apps → Web app
 // ════════════════════════════════════════════
-const FB_CONFIG = {// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+const FB_CONFIG = {
+    apiKey: "AIzaSyDhXqCpvNLZqyp5ekSNAhkM6122BNnBa3w",
+    authDomain: "frantreesa-mini-mart.firebaseapp.com",
+    projectId: "frantreesa-mini-mart",
+    storageBucket: "frantreesa-mini-mart.firebasestorage.app",
+    messagingSenderId: "915723169038",
+    appId: "1:915723169038:web:a5bbf57af556aa361fbb5f",
+    measurementId: "G-XQ0ZG0V9K6"
+};
 
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-{contant FB_CONFIG={
+firebase.initializeApp(FB_CONFIG);
+const auth = firebase.auth();
+const db = firebase.firestore();
   apiKey: "AIzaSyDhXqCpvNLZqyp5ekSNAhkM6122BNnBa3w",
   authDomain: "frantreesa-mini-mart.firebaseapp.com",
   projectId: "frantreesa-mini-mart",
